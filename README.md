@@ -2,8 +2,8 @@
 
 
 > [!NOTE]
-> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-13 · 39 次提交 · **千界花园 H9 系**
-> 🏠 [账户主页](https://github.com/yimeng2026) ｜ 🗂 [全目录 garden-index](https://github.com/yimeng2026/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/yimeng2026/garden-registry)
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-25 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/garden-null-registry/commits/main) · **千界花园 H9 系**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
 
 把 FLORA 的「假设—匹配随机零模型—判 null 锁死」做成**跨领域公开登记系统**：注册假设、预注册零模型与判定规则、公开 null 结果——阴性结果与阳性同等可发现、可引用。
 
@@ -60,13 +60,13 @@ PY
 
 | 项目 | 关系 |
 |---|---|
-| [garden-stage-gate](https://github.com/yimeng2026/garden-stage-gate) | 预注册纪律 |
-| [garden-fcf](https://github.com/yimeng2026/garden-fcf) | FCF schema |
-| [garden-matfalsify](https://github.com/yimeng2026/garden-matfalsify) | null 来源 |
-| [garden-sindy-null](https://github.com/yimeng2026/garden-sindy-null) | null 来源 |
+| [garden-stage-gate](https://github.com/YIMENGLAOSHI/garden-stage-gate) | 预注册纪律 |
+| [garden-fcf](https://github.com/YIMENGLAOSHI/garden-fcf) | FCF schema |
+| [garden-matfalsify](https://github.com/YIMENGLAOSHI/garden-matfalsify) | null 来源 |
+| [garden-sindy-null](https://github.com/YIMENGLAOSHI/garden-sindy-null) | null 来源 |
 
-**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+**完整目录**：[garden-index](https://github.com/YIMENGLAOSHI/garden-index)
 
 ---
 
-**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
+**跨线连接层**：[映射表](https://github.com/YIMENGLAOSHI/garden-crosswalk) · [领域模板](https://github.com/YIMENGLAOSHI/garden-templates) · [端到端演示](https://github.com/YIMENGLAOSHI/garden-demo) · [总索引](https://github.com/YIMENGLAOSHI/garden-index)
